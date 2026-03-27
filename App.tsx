@@ -434,6 +434,20 @@ const App: React.FC = () => {
                         </div>
                     </button>
                 </div>
+
+                <div className="mt-20 py-8 w-full border-t border-slate-200 dark:border-slate-800 flex flex-col items-center gap-2">
+                    <div className="flex items-center gap-2 text-slate-400 dark:text-slate-500 mb-2">
+                        <ShieldCheck className="w-4 h-4" />
+                        <span className="text-[10px] font-black uppercase tracking-[0.2em]">Bản quyền nội dung thuộc về tác giả</span>
+                    </div>
+                    <p className="text-sm md:text-base font-medium text-slate-600 dark:text-slate-400 text-center leading-relaxed">
+                        Tác giả: <span className="text-indigo-600 dark:text-indigo-400 font-black">Thầy Vũ Tiến Lực</span> 
+                        <span className="mx-3 text-slate-300 dark:text-slate-700">|</span> 
+                        Trường THPT Nguyễn Hữu Cảnh _ TP Hồ Chí Minh 
+                        <span className="mx-3 text-slate-300 dark:text-slate-700">|</span> 
+                        SĐT: <span className="font-bold text-slate-900 dark:text-white">0969068849</span>
+                    </p>
+                </div>
             </div>
         );
     }
@@ -496,6 +510,16 @@ const App: React.FC = () => {
                         <h3 className="text-xl font-black text-slate-800 dark:text-white mb-1">Giải Toán Polya</h3>
                         <p className="text-xs text-slate-500 font-bold">4 bước tư duy giải toán</p>
                     </button>
+                </div>
+
+                <div className="mt-20 py-8 w-full border-t border-slate-200 dark:border-slate-800 flex flex-col items-center gap-2">
+                    <p className="text-xs md:text-sm font-medium text-slate-500 dark:text-slate-400 text-center leading-relaxed">
+                        Tác giả: <span className="text-indigo-600 dark:text-indigo-400 font-black">Thầy Vũ Tiến Lực</span> 
+                        <span className="mx-3 text-slate-300 dark:text-slate-700">|</span> 
+                        Trường THPT Nguyễn Hữu Cảnh _ TP Hồ Chí Minh 
+                        <span className="mx-3 text-slate-300 dark:text-slate-700">|</span> 
+                        SĐT: <span className="font-bold text-slate-900 dark:text-white">0969068849</span>
+                    </p>
                 </div>
             </div>
         );
